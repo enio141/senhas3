@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_app" android:title="Tela de Senhas" />
+    <item android:id="@+id/menu_cadastro" android:title="Configurar Acesso (Login)" />
+    <item android:id="@+id/menu_sair" android:title="Sair" />
+</menu>
