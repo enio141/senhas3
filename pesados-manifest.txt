@@ -1,0 +1,4 @@
+# Arquivos pesados de senhas3 (ficam no Drive, nao no GitHub)
+# Remoto rclone: gdrive:Projetos/senhas3/arquivos-pesados
+2620360	arquivos-pesados/abertura.mp4
+15632529	arquivos-pesados/senhas31.zip

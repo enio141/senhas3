@@ -9,3 +9,13 @@
 /build
 /captures
 .externalNativeBuild
+
+# --- Arquivos pesados moram no Google Drive (rclone), nao no GitHub ---
+arquivos-pesados/*
+!arquivos-pesados/.gitkeep
+*.zip
+*.apk
+*.aab
+*.mp4
+*.db
+*.sqlite

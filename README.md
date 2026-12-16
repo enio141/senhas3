@@ -215,3 +215,20 @@ Version: 1.0 (versionCode: 1)
 ---
 
 *Documentação gerada para fins de contextualização do projeto para equipes de desenvolvimento e ferramentas de IA.*
+
+## Arquivos pesados (Google Drive + rclone)
+
+Codigo e controle de versoes ficam aqui no GitHub; arquivo pesado
+(ZIP, APK, video, banco) fica no Google Drive, em
+`Projetos/senhas3/arquivos-pesados`, sincronizado com rclone.
+
+Primeira vez (Termux): `pkg install rclone git`, depois `rclone config`
+criando o remoto com o nome `gdrive`, e nesta pasta `chmod +x pesados.sh .githooks/pre-push && ./pesados.sh instalar`
+para ativar o hook que sobe os pesados antes de cada push.
+
+- `./pesados.sh baixar` — traz os pesados do Drive e coloca cada um no lugar
+- `./pesados.sh subir` — manda os pesados novos/alterados para o Drive
+- `./pesados.sh status` — lista o que esta em `arquivos-pesados/`
+
+A lista do que esta no Drive fica em `pesados-manifest.txt` (esse arquivo
+vai para o GitHub). Nada e apagado automaticamente de nenhum lado.
